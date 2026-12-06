@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="示例频道",示例普通频道
+https://example.invalid/ordinary.m3u8
+#EXTINF:-1 group-title="示例频道",示例4K频道
+https://example.invalid/4k.m3u8
+#EXTINF:-1 group-title="示例频道",示例高清频道
+https://example.invalid/hd.m3u8
